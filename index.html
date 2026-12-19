@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kingsley Obo Danquah — Software Engineer. A personal engineering profile.">
+<meta name="theme-color" content="#171717">
+<title>CODE / IDENTITY — Kingsley Obo Danquah</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#171717;--text:#f0ede4;--muted:#96968e;--line:#42423d;--panel:#242424;--accent:#c7f36b;--btn:#242424}
+[data-theme=light]{color-scheme:light;--bg:#f0ede4;--text:#171717;--muted:#77776f;--line:#d4d0c6;--panel:#e8e4da;--accent:#829d36;--btn:#e8e4da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"Space Grotesk",Arial,sans-serif;transition:background .25s,color .25s}button,a{font:inherit}a{color:inherit}
+.shell{width:min(1280px,100% - 88px);margin:0 auto}
+.mono,.label,.nav,.issue,.index-no,.terminal,.footer-meta{font-family:"IBM Plex Mono",Consolas,monospace}
+header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:15px;letter-spacing:-.04em}.brand small{font:10px "IBM Plex Mono",monospace;color:var(--muted);letter-spacing:.09em;margin-left:12px}
+.nav{display:flex;align-items:center;gap:28px;font-size:10px;letter-spacing:.08em;color:var(--muted)}
+.issue{font-size:10px;letter-spacing:.08em}
+.theme{border:1px solid var(--line);background:transparent;color:var(--text);padding:10px 13px;cursor:pointer;font:10px "IBM Plex Mono",monospace;letter-spacing:.05em;transition:background .2s,color .2s}
+.theme:hover{background:var(--accent);color:#171717;border-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+main{padding:63px 0 40px}
+.kicker{display:flex;gap:14px;align-items:center;margin-bottom:33px}.label{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.kicker-line{width:54px;height:1px;background:var(--accent)}
+.editorial{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(260px,.8fr);gap:clamp(34px,7vw,100px);align-items:start}
+.hero{position:relative;padding:0 0 43px;border-bottom:1px solid var(--line)}
+.role-tag{font:11px "IBM Plex Mono",monospace;letter-spacing:.11em;color:var(--accent);text-transform:uppercase}
+h1{font-size:clamp(76px,12vw,164px);line-height:.79;letter-spacing:-.095em;font-weight:600;margin:27px 0 31px}
+h1 span{display:block}h1 span:nth-child(2){padding-left:.28em}h1 span:nth-child(3){letter-spacing:-.105em}
+.hero-bottom{display:grid;grid-template-columns:100px minmax(0,460px);gap:25px;align-items:start}
+.hero-mark{font:11px "IBM Plex Mono",monospace;color:var(--muted);padding-top:5px}
+.intro{font-size:clamp(17px,1.75vw,21px);line-height:1.48;letter-spacing:-.035em;margin:0;max-width:500px}
+.avail{display:inline-flex;align-items:center;gap:9px;margin-top:24px;font:10px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.avail:before{content:"";width:7px;height:7px;background:var(--accent);border-radius:50%}
+.aside{padding-top:4px}.index-head{display:flex;justify-content:space-between;padding:0 0 14px;border-bottom:1px solid var(--line)}
+.skills{list-style:none;padding:0;margin:0}
+.skills li{display:grid;grid-template-columns:43px 1fr;gap:11px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);transition:padding .2s,color .2s}
+.skills li:hover{padding-left:6px;color:var(--accent)}
+.index-no{color:var(--accent);font-size:12px}.skill-name{font-size:clamp(13px,1.35vw,16px);font-weight:600;letter-spacing:-.025em}
+.terminal{margin-top:37px;border:1px solid var(--line);background:var(--panel);padding:19px 20px 17px}
+.terminal-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line);color:var(--muted);font-size:9px;letter-spacing:.09em}
+.terminal-screen{padding:14px 0 10px;min-height:102px;font-size:11px;line-height:1.85}
+.prompt{color:var(--accent)}.terminal-output{padding-left:13px;color:var(--text)}
+.run{border:0;background:transparent;color:var(--muted);padding:6px 0 0;cursor:pointer;font:10px "IBM Plex Mono",monospace;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.run:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.contact{margin-top:49px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;padding:19px 0 15px}
+.contact-item{display:flex;flex-direction:column;gap:7px}.contact-item:nth-child(2){align-items:center}.contact-item:nth-child(3){align-items:flex-end}
+.contact-value{font-size:13px;letter-spacing:-.02em}.contact-value a{text-decoration:none}.contact-value a:hover{color:var(--accent)}
+.copy{display:inline-flex;align-items:center;gap:9px;border:0;background:none;color:var(--accent);padding:0;cursor:pointer;font:10px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.05em}
+.copy:hover{text-decoration:underline;text-underline-offset:4px}
+footer{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:15px;color:var(--muted);font:9px "IBM Plex Mono",monospace;letter-spacing:.09em;text-transform:uppercase}
+@media(min-width:1400px){main{padding-top:80px}.hero{padding-bottom:57px}.terminal{margin-top:46px}}
+@media(max-width:800px){.shell{width:calc(100% - 48px)}header{height:72px}.nav{gap:15px}.nav .issue{display:none}main{padding-top:48px}.editorial{grid-template-columns:1fr 1fr;gap:30px}h1{font-size:clamp(68px,12.2vw,105px)}.hero-bottom{grid-template-columns:65px 1fr;gap:15px}.intro{font-size:17px}}
+@media(max-width:600px){.shell{width:calc(100% - 36px)}header{height:66px}.brand small{display:none}.nav{gap:0}.nav .issue{display:none}main{padding-top:38px}.kicker{margin-bottom:28px}.editorial{grid-template-columns:1fr;gap:36px}h1{font-size:clamp(72px,20vw,116px);margin:22px 0 25px}.hero{padding-bottom:30px}.hero-bottom{grid-template-columns:54px 1fr;gap:12px}.intro{font-size:18px}.aside{display:grid;grid-template-columns:1fr;gap:0}.terminal{margin-top:29px}.skills li{padding:15px 0}.contact{grid-template-columns:1fr 1fr;gap:22px;margin-top:37px}.contact-item:nth-child(2){align-items:flex-end}.contact-item:nth-child(3){grid-column:1/-1;align-items:flex-start}.contact-value{font-size:12px}footer{font-size:8px}}
+@media(max-width:360px){.shell{width:calc(100% - 28px)}h1{font-size:68px}.theme{padding:9px;font-size:9px}.hero-bottom{grid-template-columns:1fr}.hero-mark{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header><div class="brand">KOD.<small>PERSONAL ENGINEERING PROFILE</small></div><nav class="nav" aria-label="Page controls"><span class="issue">ISSUE 001 — DECEMBER 2026</span><button class="theme" id="theme-toggle" type="button" aria-label="Switch to light theme">LIGHT ↗</button></nav></header>
+<main>
+<div class="kicker"><span class="kicker-line" aria-hidden="true"></span><span class="label">Code / Identity</span><span class="label">— 01</span></div>
+<div class="editorial">
+<section class="hero" aria-labelledby="name">
+<div class="role-tag">Software Engineer</div>
+<h1 id="name"><span>KINGSLEY</span><span>OBO</span><span>DANQUAH.</span></h1>
+<div class="hero-bottom"><div class="hero-mark">PROFILE<br>001—KOD</div><div><p class="intro">I build practical digital solutions through software development, automation and thoughtful user experiences.</p><div class="avail">Available for opportunities</div></div></div>
+</section>
+<aside class="aside" aria-label="Technical profile">
+<section aria-labelledby="skills-title"><div class="index-head"><span class="label" id="skills-title">Technical index</span><span class="label">01—03</span></div>
+<ol class="skills"><li><span class="index-no">01</span><span class="skill-name">JAVASCRIPT / REACT</span></li><li><span class="index-no">02</span><span class="skill-name">PYTHON</span></li><li><span class="index-no">03</span><span class="skill-name">BACKEND DEVELOPMENT</span></li></ol></section>
+<section class="terminal" aria-label="Interactive profile terminal"><div class="terminal-top"><span>PROFILE.SHELL</span><span>READY</span></div><div class="terminal-screen" id="terminal-output" aria-live="polite"><div><span class="prompt">$</span> whoami</div><div class="terminal-output">kingsley.obo.danquah</div></div><button class="run" id="run-command" type="button">RUN NEXT COMMAND ↵</button></section>
+</aside>
+</div>
+<section class="contact" aria-label="Contact details"><div class="contact-item"><span class="label">Email</span><span class="contact-value"><a href="mailto:kofiobo23@gmail.com">kofiobo23@gmail.com</a></span></div><div class="contact-item"><span class="label">LinkedIn</span><span class="contact-value"><a href="https://www.linkedin.com/in/kingsley-obo-danquah-92b16732a/" target="_blank" rel="noopener noreferrer">Connect professionally ↗</a></span></div><div class="contact-item"><button class="copy" id="copy-email" type="button"><span>COPY EMAIL</span><span aria-hidden="true">↗</span></button><span class="label" id="copy-status" role="status" aria-live="polite"></span></div></section>
+</main>
+<footer><span>CODE / IDENTITY</span><span class="footer-meta">KINGSLEY OBO DANQUAH · <span id="year"></span></span></footer>
+</div>
+<script>
+(()=>{const root=document.documentElement,toggle=document.getElementById('theme-toggle'),stored=localStorage.getItem('kod-theme');const first=stored==='light'||stored==='dark'?stored:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
+function theme(value){root.dataset.theme=value;const next=value==='dark'?'light':'dark';toggle.textContent=next.toUpperCase()+' ↗';toggle.setAttribute('aria-label','Switch to '+next+' theme');document.querySelector('meta[name="theme-color"]').content=value==='dark'?'#171717':'#f0ede4'}
+theme(first);toggle.addEventListener('click',()=>{const value=root.dataset.theme==='dark'?'light':'dark';theme(value);localStorage.setItem('kod-theme',value)});
+const lines=[['$ role','software.engineer'],['$ status','available_for_opportunities']];let current=0;document.getElementById('run-command').addEventListener('click',()=>{const out=document.getElementById('terminal-output'),[cmd,result]=lines[current];out.innerHTML='<div><span class="prompt">'+cmd.slice(0,1)+'</span>'+cmd.slice(1)+'</div><div class="terminal-output"></div>';out.querySelector('.terminal-output').textContent=result;current=(current+1)%lines.length});
+document.getElementById('copy-email').addEventListener('click',async()=>{const status=document.getElementById('copy-status');try{await navigator.clipboard.writeText('kofiobo23@gmail.com');status.textContent='EMAIL COPIED'}catch{status.textContent='COPY UNAVAILABLE — USE EMAIL LINK'}setTimeout(()=>status.textContent='',2500)});
+document.getElementById('year').textContent=new Date().getFullYear()})();
+</script>
+</body>
+</html>
